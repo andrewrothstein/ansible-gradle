@@ -25,4 +25,4 @@ dl_ver()
     printf "  '%s': sha256:%s\n" "$ver" "$sum"
 }
 
-dl_ver ${1:-9.9.2}
+dl_ver ${1:-9.9.3}
