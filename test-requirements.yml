@@ -1,2 +1,7 @@
 ---
+# Installed from git at fixed commits rather than through Ansible Galaxy.
+# 2.2.5
 - name: andrewrothstein.temurin
+  src: https://github.com/andrewrothstein/ansible-temurin.git
+  scm: git
+  version: a2ba1dc70ab80c82cfdc1bbcf9e684ab080a3e9e
